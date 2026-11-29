@@ -1,7 +1,11 @@
 package basics;
 
+import java.util.Arrays;
+
 public class SwitchCase {
     public static void main(String[] args) {
+        String name = new String("sumaira nishat");
+        System.out.println("name :" + name); /* another way of creating strings */
         String mode = "light";
         switch (mode){
             case "dark" :
@@ -20,5 +24,13 @@ public class SwitchCase {
         }else{
             System.out.println("default");
         }
+        System.out.println(capitalizingMode(mode));
+        String[] fruits = {"banana", "apple", "orange"};
+        String[] sports = new String[5];
+        System.out.println("fruits :" + Arrays.toString(fruits)); //correct way of printing cpntents of array
+        System.out.println("sports :" + sports);
+    }
+    static String capitalizingMode(String mode){
+        return mode.toUpperCase();
     }
 }
