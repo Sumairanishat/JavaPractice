@@ -29,6 +29,17 @@ public class SwitchCase {
         String[] sports = new String[5];
         System.out.println("fruits :" + Arrays.toString(fruits)); //correct way of printing cpntents of array
         System.out.println("sports :" + sports);
+
+        int[] ages = {};
+        int[] heights = new int[5];
+        boolean[] isTrue = new boolean[5];
+        System.out.println("isTrue:" + Arrays.toString(isTrue));
+        System.out.println("heights :" + Arrays.toString(heights));
+        System.out.println("ages :" + Arrays.toString(ages));
+        for(String fruit : fruits){ //enhanced for-loop
+            System.out.println("fruit :" + fruit);
+        }
+
     }
     static String capitalizingMode(String mode){
         return mode.toUpperCase();
