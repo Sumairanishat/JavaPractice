@@ -17,8 +17,16 @@ class BankAccount{
     double withdraw(double amount){
         return balance -= amount;
     }
-    void displayDetilas(){
-        System.out.println("Account holder " +accountHolder + "account number " + accountNumber);
+    String getAccountHolder() {
+        return accountHolder;
+    }
+
+    long getAccountNumber() {
+        return accountNumber;
+    }
+
+    double getBalance() {
+        return balance;
     }
 }
 public class Encapsulation {
@@ -26,7 +34,7 @@ public class Encapsulation {
         BankAccount acc1 = new  BankAccount("Tommy",1000,0.01);
         System.out.println(acc1);
         acc1.getData();
-        acc1.displayDetilas();
+
 
     }
 }
